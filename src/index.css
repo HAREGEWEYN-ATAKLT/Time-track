@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E3A8A;
+  --color-accent: #22C55E;
+  --color-bg-main: #F5F7FA;
+  --color-text-secondary: #555555;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-main text-primary;
+  }
+}
+
+.phone-input-container .PhoneInputInput {
+  @apply bg-transparent outline-none w-full ml-2;
+}
+
+.phone-input-container .PhoneInputCountry {
+  @apply flex items-center gap-2;
+}
+
+.phone-input-container .PhoneInputCountrySelect {
+  @apply absolute inset-0 opacity-0 cursor-pointer;
+}
+
+.phone-input-container .PhoneInputCountryIcon--border {
+  @apply border border-slate-200 rounded-sm;
+}
